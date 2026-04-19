@@ -1,0 +1,48 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background: beige;
+}
+.taskForm{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.task{
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.task button{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.listForm{
+  width: 100%;
+  overflow: hidden;
+}
+.list{
+   float: left;
+   width: 33.33%;
+   padding: 15px;
+   box-sizing: border-box; 
+   border: 1px solid;
+}
+.left h3{
+    color: red;
+    text-decoration: underline black;
+}
+.centre h3{
+    color: green;
+    text-decoration: underline black;
+}
+.right h3{
+    color: blue;
+    text-decoration: underline black;
+}

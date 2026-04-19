@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task Manager</title>
+        <link rel="stylesheet" href="Tracker.css">
+    </head>
+    <body>
+        <div class="taskForm">
+            <input type="text" id="task" placeholder="Reminder Heading: ">
+            <input type="text" id="notes" placeholder="Additional Notes: ">
+            <select id="priority">
+                <option value="Top">Top Priority</option>
+                <option value="Standard">Standard Priority</option>
+                <option value=" ">No Priority</option>
+            </select>
+            <input type="date" id="deadlineDate">
+            <input type="time" id="deadlineTime">
+            <button id="add">New Reminder</button>
+        </div>
+        <div class="listForm">
+            <div class="list left" id="highList">
+                <h3>Urgent Tasks</h3>
+            </div>
+            <div class="list centre" id="midList">
+               <h3>Standard Tasks</h3>
+            </div>
+            <div class="list right" id="lowList">
+                <h3>Trivial Tasks</h3>
+            </div>
+        </div>
+        <script src="Tracker.js"></script>
+    </body>
+</html>
+

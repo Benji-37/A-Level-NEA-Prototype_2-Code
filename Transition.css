@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    height: 100vh;
+}
+.column{
+    overflow: auto;
+    padding: 20px;
+}
+.column a{
+    color: black;
+    text-decoration: none;
+}
+.column a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    background-color: beige
+}
+.fa-clock{
+    font-size: 70px;
+}
+.right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: beige;
+    flex-grow: 1;
+}
+.fa-calendar{
+    font-size: 70px;
+}
+.divider{
+    width: 10px;
+    background-color: black;
+}

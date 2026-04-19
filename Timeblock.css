@@ -1,0 +1,53 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    line-height: 1;
+    background-color: beige;
+}
+textarea{
+    background: transparent;
+    border: none;
+    resize: none;
+    color: black;
+    border-left: 1px solid black;
+    padding: 10px;
+}
+.jumbotron{
+    text-align: center;
+    background-color: transparent;
+    color: black;
+    border-radius: 0;
+    border-bottom: 10px solid gray;
+}
+.description{
+    white-space: pre-wrap;
+}
+.timeRow{
+    text-align: left;
+    border-radius: 15px;
+    white-space: pre-wrap;
+    border-top: 1px solid;
+    height: 88px;
+}
+.row{
+    white-space: pre-wrap;
+    border-top: 1px solid;
+    height: 80px;
+}
+.hour{
+    background-color: white;
+    color: black;
+    border-top: 1px dashed black;
+}
+.past{
+    background-color: gray;
+    color: white;
+}
+.present{
+    background-color: crimson;
+    color: white;
+}
+.future{
+    background-color: green;
+    color: white;
+}
